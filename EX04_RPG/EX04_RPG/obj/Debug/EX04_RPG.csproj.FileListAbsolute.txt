@@ -1,0 +1,7 @@
+C:\afya-poo-atv01\EX04_RPG\EX04_RPG\bin\Debug\EX04_RPG.exe.config
+C:\afya-poo-atv01\EX04_RPG\EX04_RPG\bin\Debug\EX04_RPG.exe
+C:\afya-poo-atv01\EX04_RPG\EX04_RPG\bin\Debug\EX04_RPG.pdb
+C:\afya-poo-atv01\EX04_RPG\EX04_RPG\obj\Debug\EX04_RPG.csproj.AssemblyReference.cache
+C:\afya-poo-atv01\EX04_RPG\EX04_RPG\obj\Debug\EX04_RPG.csproj.CoreCompileInputs.cache
+C:\afya-poo-atv01\EX04_RPG\EX04_RPG\obj\Debug\EX04_RPG.exe
+C:\afya-poo-atv01\EX04_RPG\EX04_RPG\obj\Debug\EX04_RPG.pdb

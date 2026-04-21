@@ -1,0 +1,7 @@
+C:\afya-poo-atv01\EX01_Lampada\EX01_Lampada\bin\Debug\EX01_Lampada.exe.config
+C:\afya-poo-atv01\EX01_Lampada\EX01_Lampada\bin\Debug\EX01_Lampada.exe
+C:\afya-poo-atv01\EX01_Lampada\EX01_Lampada\bin\Debug\EX01_Lampada.pdb
+C:\afya-poo-atv01\EX01_Lampada\EX01_Lampada\obj\Debug\EX01_Lampada.csproj.AssemblyReference.cache
+C:\afya-poo-atv01\EX01_Lampada\EX01_Lampada\obj\Debug\EX01_Lampada.csproj.CoreCompileInputs.cache
+C:\afya-poo-atv01\EX01_Lampada\EX01_Lampada\obj\Debug\EX01_Lampada.exe
+C:\afya-poo-atv01\EX01_Lampada\EX01_Lampada\obj\Debug\EX01_Lampada.pdb

@@ -1,0 +1,7 @@
+C:\afya-poo-atv01\EX03_Conta\EX03_Conta\bin\Debug\EX03_Conta.exe.config
+C:\afya-poo-atv01\EX03_Conta\EX03_Conta\bin\Debug\EX03_Conta.exe
+C:\afya-poo-atv01\EX03_Conta\EX03_Conta\bin\Debug\EX03_Conta.pdb
+C:\afya-poo-atv01\EX03_Conta\EX03_Conta\obj\Debug\EX03_Conta.csproj.AssemblyReference.cache
+C:\afya-poo-atv01\EX03_Conta\EX03_Conta\obj\Debug\EX03_Conta.csproj.CoreCompileInputs.cache
+C:\afya-poo-atv01\EX03_Conta\EX03_Conta\obj\Debug\EX03_Conta.exe
+C:\afya-poo-atv01\EX03_Conta\EX03_Conta\obj\Debug\EX03_Conta.pdb

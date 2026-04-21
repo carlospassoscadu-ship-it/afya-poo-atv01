@@ -1,0 +1,7 @@
+C:\afya-poo-atv01\EX02_Cofre\EX02_Cofre\bin\Debug\EX02_Cofre.exe.config
+C:\afya-poo-atv01\EX02_Cofre\EX02_Cofre\bin\Debug\EX02_Cofre.exe
+C:\afya-poo-atv01\EX02_Cofre\EX02_Cofre\bin\Debug\EX02_Cofre.pdb
+C:\afya-poo-atv01\EX02_Cofre\EX02_Cofre\obj\Debug\EX02_Cofre.csproj.AssemblyReference.cache
+C:\afya-poo-atv01\EX02_Cofre\EX02_Cofre\obj\Debug\EX02_Cofre.csproj.CoreCompileInputs.cache
+C:\afya-poo-atv01\EX02_Cofre\EX02_Cofre\obj\Debug\EX02_Cofre.exe
+C:\afya-poo-atv01\EX02_Cofre\EX02_Cofre\obj\Debug\EX02_Cofre.pdb
